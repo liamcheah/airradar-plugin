@@ -1,7 +1,7 @@
 ---
 name: airradar-market-research
 description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases.
-version: 3.0.0
+version: 3.0.1
 license: MIT
 ---
 
