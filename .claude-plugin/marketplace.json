@@ -1,0 +1,19 @@
+{
+  "name": "airradar",
+  "owner": {
+    "name": "Air Radar",
+    "email": "support@airradar.pro"
+  },
+  "metadata": {
+    "description": "The Air Radar plugin"
+  },
+  "plugins": [
+    {
+      "name": "airradar-market-intelligence",
+      "source": "./",
+      "description": "Market research from Air Radar: trends, the evidence behind them, AI model views, insider trades, economic events and news.",
+      "version": "2.1.0",
+      "category": "finance"
+    }
+  ]
+}

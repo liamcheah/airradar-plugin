@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "airradar": {
+      "type": "streamable-http",
+      "url": "https://airradar.pro/api/developer/mcp",
+      "description": "Read-only market research from Air Radar",
+      "timeout": 30000
+    }
+  }
+}

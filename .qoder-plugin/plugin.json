@@ -1,0 +1,11 @@
+{
+  "name": "airradar-market-intelligence",
+  "version": "2.1.0",
+  "description": "Market research from Air Radar: trends, the evidence behind them, AI model views, insider trades, economic events and news.",
+  "author": {
+    "name": "Air Radar"
+  },
+  "skills": [
+    "skills/airradar-market-research"
+  ]
+}
