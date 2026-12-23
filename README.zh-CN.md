@@ -37,7 +37,7 @@
 Qwen Code：
 
 ```
-qwen extensions install liamcheah/airradar-plugin
+qwen extensions install liamcheah/airradar-plugin:airradar-market-intelligence
 ```
 
 ## 说明

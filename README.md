@@ -55,7 +55,13 @@ gemini extensions install https://github.com/liamcheah/airradar-plugin
 **Qwen Code**
 
 ```
-qwen extensions install liamcheah/airradar-plugin
+qwen extensions install liamcheah/airradar-plugin:airradar-market-intelligence
+```
+
+**Only the skill, for any agent that supports skills**
+
+```
+npx skills add liamcheah/airradar-plugin
 ```
 
 **Any other app:** add the server address above, or follow the steps at https://airradar.pro/mcp.
