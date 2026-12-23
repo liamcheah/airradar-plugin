@@ -2,37 +2,40 @@
 
 [English](README.md)
 
-为你的 AI 助手提供最新的市场研究数据：股票、ETF、指数、外汇、大宗商品、债券收益率和加密货币。每个结论都附有依据和测量时间。
+为你的 AI 助手提供公司和经济研究：数据来自官方公开来源，并用通俗的语言解读。每个回答都注明日期和来源。
 
-- **服务器地址：** `https://airradar.pro/api/developer/mcp`（Streamable HTTP）
+- **服务器地址：** `https://airradar.pro/api/developer/mcp/public`（Streamable HTTP）
 - **登录：** 不需要
 - **权限：** 只读。不能下单、转账或修改任何账户。
 
 ## 可以这样问
 
-- 从昨天到现在，哪些股票和大宗商品的趋势发生了变化？
-- 英伟达现在走势如何？依据是什么？
-- 比较苹果、微软和黄金的趋势和波动率。
+- 英伟达还在增长吗？给我看最新业绩。
+- 比较苹果、微软和好市多的增长、利润率和负债。
+- 特斯拉最近向 SEC 报告了哪些重要事件？
 - 本周有没有公司高管买入自家公司的股票？
-- 未来 7 天有哪些重要的经济事件？
+- 未来两周有哪些重要的美国经济数据公布？目前通胀如何？
 
 ## 工具
 
-| 工具 | 返回内容 |
-| --- | --- |
-| `get_market_radar` | 哪些市场在上涨、横盘或下跌，以及有哪些变化 |
-| `get_asset_outlook` | 单个市场的趋势判断及其依据 |
-| `compare_assets` | 并排比较 2 至 6 个市场 |
-| `get_ai_council` | 多个 AI 模型对同一组事实的看法，以及分歧所在 |
-| `get_insider_trades` | 美国上市公司内部人士的买卖记录，来自 SEC 公开文件 |
-| `get_economic_calendar` | 即将公布的经济事件 |
-| `get_market_news` | 近期新闻标题，附来源和链接 |
-| `get_daily_brief` | 今日市场简报 |
-| `search_assets` | 按名称查找正确的代码 |
+| 工具 | 返回内容 | 官方来源 |
+| --- | --- | --- |
+| `search_companies` | 按公司名称查找股票代码 | SEC |
+| `get_company_financials` | 收入、利润、利润率、增长、现金和负债 | SEC |
+| `compare_companies` | 并排比较 2 至 5 家公司 | SEC |
+| `get_company_filings` | 近期公告及其含义 | SEC |
+| `get_insider_trades` | 公司内部人士的买卖记录 | SEC |
+| `get_treasury_yields` | 美国国债收益率曲线及其变化 | 美国财政部 |
+| `get_exchange_rates` | 约 30 种货币的每日参考汇率 | 欧洲央行 |
+| `get_futures_positioning` | 大型投机者在 24 个期货市场的持仓 | CFTC |
+| `get_economic_calendar` | 即将公布的美国经济数据和美联储决议 | BLS、BEA、美国人口普查局、美联储 |
+| `get_economic_indicators` | 美国通胀、就业、工资和利率 | BLS、美联储 |
+
+Air Radar 是独立服务，未获上述任何机构认可或背书。
 
 ## 安装
 
-在应用的 MCP 设置中添加上面的服务器地址即可，类型选择 Streamable HTTP。各应用的步骤见 https://airradar.pro/mcp（英文）。
+在应用的 MCP 设置中添加上面的服务器地址即可，类型选择 Streamable HTTP。工具说明见 https://airradar.pro/mcp/public-data（英文）。
 
 Qwen Code：
 
@@ -40,13 +43,13 @@ Qwen Code：
 qwen extensions install liamcheah/airradar-plugin:airradar-market-intelligence
 ```
 
-## 说明
+## 限制
 
-数据只描述当前状况，不是预测、交易信号或投资建议。
+公司数据只涵盖向美国 SEC 提交报告的公司，部分外国公司只公布年度数据。不提供实时价格、预测、交易信号或投资建议。
 
 ## 隐私
 
-本插件不会在你的电脑上运行任何代码。你的助手只会把工具参数（例如股票代码或搜索词）发送给 Air Radar。隐私政策：https://airradar.pro/privacy
+本插件不会在你的电脑上运行任何代码。你的助手只会把工具参数（例如股票代码）发送给 Air Radar。隐私政策：https://airradar.pro/privacy
 
 ## 支持
 

@@ -11,8 +11,8 @@
     {
       "name": "airradar-market-intelligence",
       "source": "./",
-      "description": "Market research from Air Radar: trends, the evidence behind them, AI model views, insider trades, economic events and news.",
-      "version": "2.1.0",
+      "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
+      "version": "3.0.0",
       "category": "finance"
     }
   ]

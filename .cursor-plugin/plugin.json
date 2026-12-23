@@ -1,25 +1,25 @@
 {
   "name": "airradar-market-intelligence",
-  "version": "2.1.0",
-  "description": "Market research from Air Radar: trends, the evidence behind them, AI model views, insider trades, economic events and news.",
+  "version": "3.0.0",
+  "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
   "author": {
     "name": "Air Radar",
     "email": "support@airradar.pro",
     "url": "https://airradar.pro"
   },
-  "homepage": "https://airradar.pro/mcp",
+  "homepage": "https://airradar.pro/mcp/public-data",
   "repository": "https://github.com/liamcheah/airradar-plugin",
   "license": "MIT",
   "keywords": [
     "finance",
-    "markets",
     "stocks",
-    "etf",
-    "forex",
-    "crypto",
-    "economic-calendar",
-    "insider-trading",
+    "company-financials",
     "sec-filings",
+    "insider-trading",
+    "economic-calendar",
+    "economy",
+    "interest-rates",
+    "exchange-rates",
     "market-research",
     "mcp"
   ],
@@ -27,7 +27,7 @@
   "skills": "./skills/",
   "mcpServers": {
     "airradar": {
-      "url": "https://airradar.pro/api/developer/mcp"
+      "url": "https://airradar.pro/api/developer/mcp/public"
     }
   }
 }

@@ -9,12 +9,12 @@ Air Radar is a hosted remote MCP server. There is nothing to download, build or 
   "mcpServers": {
     "airradar": {
       "type": "streamableHttp",
-      "url": "https://airradar.pro/api/developer/mcp"
+      "url": "https://airradar.pro/api/developer/mcp/public"
     }
   }
 }
 ```
 
-Some apps name the type `http` or `streamable-http`, or need only `url`. Steps for each app: https://airradar.pro/mcp
+Some apps name the type `http` or `streamable-http`, or need only `url`. More about the tools: https://airradar.pro/mcp/public-data
 
-2. Check it: call `search_assets` with `{"query": "nvidia"}`. It should return NVDA.
+2. Check it: call `search_companies` with `{"query": "nvidia"}`. It should return NVDA.

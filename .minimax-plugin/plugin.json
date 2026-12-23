@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "name": "airradar-market-intelligence",
   "displayName": "Air Radar",
-  "version": "2.1.0",
-  "description": "Market research from Air Radar: trends, the evidence behind them, AI model views, insider trades, economic events and news.",
+  "version": "3.0.0",
+  "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
   "author": "Air Radar",
   "icon": "assets/icon.png",
   "category": "Business",
   "exampleQueries": [
-    "Which stocks and commodities changed trend since yesterday?",
-    "How does Nvidia look right now, and what is that based on?",
-    "Have any executives bought shares in their own company this week?"
+    "Is Nvidia still growing? Show its latest results.",
+    "Compare Apple, Microsoft and Costco on growth, margins and debt.",
+    "Which big US economic releases are due in the next two weeks?"
   ],
   "apps": [],
   "mcpServers": [

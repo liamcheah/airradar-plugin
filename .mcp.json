@@ -2,7 +2,7 @@
   "mcpServers": {
     "airradar": {
       "type": "http",
-      "url": "https://airradar.pro/api/developer/mcp"
+      "url": "https://airradar.pro/api/developer/mcp/public"
     }
   }
 }

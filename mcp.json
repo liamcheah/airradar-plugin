@@ -3,7 +3,7 @@
   "mcpServers": {
     "airradar": {
       "type": "streamable-http",
-      "url": "https://airradar.pro/api/developer/mcp",
+      "url": "https://airradar.pro/api/developer/mcp/public",
       "extensions": {
         "com.openai": {
           "auth": {

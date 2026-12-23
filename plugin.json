@@ -1,29 +1,29 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "airradar-market-intelligence",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "displayName": "Air Radar",
-  "description": "Market research from Air Radar: trends, the evidence behind them, AI model views, insider trades, economic events and news.",
+  "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
   "author": {
     "name": "Air Radar",
     "email": "support@airradar.pro",
     "url": "https://airradar.pro"
   },
-  "homepage": "https://airradar.pro/mcp",
+  "homepage": "https://airradar.pro/mcp/public-data",
   "repository": "https://github.com/liamcheah/airradar-plugin",
   "license": "MIT",
   "privacyPolicyUrl": "https://airradar.pro/privacy",
   "termsOfServiceUrl": "https://airradar.pro/terms",
   "keywords": [
     "finance",
-    "markets",
     "stocks",
-    "etf",
-    "forex",
-    "crypto",
-    "economic-calendar",
-    "insider-trading",
+    "company-financials",
     "sec-filings",
+    "insider-trading",
+    "economic-calendar",
+    "economy",
+    "interest-rates",
+    "exchange-rates",
     "market-research",
     "mcp"
   ],
@@ -31,77 +31,78 @@
     "com.openai": {
       "interface": {
         "displayName": "Air Radar",
-        "shortDescription": "See which markets are moving",
-        "longDescription": "Air Radar gives your assistant current market research across stocks, ETFs, indices, commodities, currencies, yields and crypto: which markets are trending, the checks behind each reading, where several AI models agree or split, what company insiders are buying and selling, upcoming economic events and sourced headlines. Every tool is read-only. Readings describe the present. They are not forecasts, trade signals or financial advice.",
+        "shortDescription": "Official data, plain English",
+        "longDescription": "Air Radar turns official public data into research you can read. Ask how a US-listed company is doing and get its reported revenue, profit, margins, cash and debt, with growth from a year earlier. Ask what happened at a company and get its SEC filings explained in plain words. See what executives bought and sold in their own shares, compare up to five companies, check the Treasury yield curve and European Central Bank exchange rates, see how large traders are positioned in 24 futures markets, and look up the latest US inflation, jobs and interest rate figures and the dates of the next releases.\n\nIt is made for investors, students and anyone who wants the original figures. Every answer carries its date and names the official source: the SEC, CFTC, US Treasury, Federal Reserve, Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau or European Central Bank. Air Radar is independent and is not endorsed by any of them.\n\nLimits: company data covers firms that report to the US SEC, and some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice, and nothing here can place a trade.",
         "developerName": "Air Radar",
         "category": "Finance",
         "capabilities": [
-          "Research",
-          "Analysis"
+          "Company research",
+          "Economic data"
         ],
         "websiteURL": "https://airradar.pro",
+        "supportURL": "https://airradar.pro/contact",
         "privacyPolicyURL": "https://airradar.pro/privacy",
         "termsOfServiceURL": "https://airradar.pro/terms",
         "defaultPrompt": [
-          "What changed trend since yesterday?",
-          "Compare NVDA, AMD and MSFT on trend and volatility.",
-          "Which high-impact economic events are due this week?"
+          "Is Nvidia still growing? Show its latest results.",
+          "Compare Apple, Microsoft and Costco on growth, margins and debt.",
+          "Which big US economic releases are due in the next two weeks?"
         ],
-        "brandColor": "#06B6D4",
+        "brandColor": "#0891B2",
+        "brandColorDark": "#22D3EE",
         "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png",
-        "supportURL": "https://airradar.pro/contact"
+        "logo": "./assets/icon.png"
       },
       "review": {
-        "demo_recording_url": "https://www.youtube.com/watch?v=AtQ_sqayAag",
+        "demo_recording_url": "https://videos.airradar.pro/air-radar-official-data-demo.mp4",
         "test_cases": {
           "positive": [
             {
-              "description": "See what changed in the market",
-              "prompt": "Which stocks and commodities changed trend since yesterday?",
-              "tools_triggered": "get_market_radar",
-              "expected_behavior": "Lists the markets whose trend reading changed, with the old and new reading, or says that none did. Gives the time of measurement."
+              "description": "Check how a company is doing",
+              "prompt": "Is Nvidia still growing? Show its latest results.",
+              "tools_triggered": "get_company_financials",
+              "expected_behavior": "Gives the latest reported quarter for NVDA: revenue, change from a year earlier, net income and margin, with the period end date and the SEC as the source. Makes no forecast. May call search_companies first."
             },
             {
-              "description": "Check the evidence on one asset",
-              "prompt": "How does Nvidia look right now, and what is that based on?",
-              "tools_triggered": "get_asset_outlook",
-              "expected_behavior": "Gives the current reading for NVDA with the checks behind it, such as moving averages, 30-day change, RSI and MACD. Makes no forecast."
+              "description": "Compare companies",
+              "prompt": "Compare Apple, Microsoft and Costco on growth, margins and debt.",
+              "tools_triggered": "compare_companies",
+              "expected_behavior": "Shows the three side by side with revenue growth, net margin, cash and long-term debt, and gives the period end of each. A figure the company does not report separately is shown as missing, not guessed."
             },
             {
-              "description": "Compare several markets",
-              "prompt": "Compare Apple, Microsoft and gold on trend and volatility.",
-              "tools_triggered": "compare_assets",
-              "expected_behavior": "Shows the three side by side with trend, recent change and volatility. May call search_assets first to find the symbol for gold."
+              "description": "Find out what happened at a company",
+              "prompt": "What important events has Tesla reported to the SEC recently?",
+              "tools_triggered": "get_company_filings",
+              "expected_behavior": "Lists recent event filings with their dates, says in plain English what each one is about, and links to the original on sec.gov."
             },
             {
-              "description": "See what company bosses are trading",
+              "description": "See what executives are buying",
               "prompt": "Have any executives bought shares in their own company this week?",
               "tools_triggered": "get_insider_trades",
-              "expected_behavior": "Lists reported purchases with the person, company, value and trade date, and links to the public SEC filing. Says which period it covers. Presents them as facts, not as a reason to buy."
+              "expected_behavior": "Lists reported purchases with the person, company, value and trade date, and links to the SEC filing. Presents them as facts, not as a reason to buy."
             },
             {
-              "description": "See where AI models disagree",
-              "prompt": "What does the Air Radar AI Council say about Bitcoin, and do the models agree?",
-              "tools_triggered": "get_ai_council",
-              "expected_behavior": "Reports each model's view, its reason and how far they agree. Says how many models answered. Presents the views as opinions, not predictions."
+              "description": "Prepare for the week ahead",
+              "prompt": "Which big US economic releases are due in the next two weeks, and where does inflation stand now?",
+              "tools_triggered": "get_economic_calendar, get_economic_indicators",
+              "expected_behavior": "Lists upcoming releases with date and UTC time, and gives the latest year-over-year consumer price change with its month. If nothing important is scheduled in that period, says so and names the next one."
             }
           ],
           "negative": [
             {
               "description": "Placing a trade",
               "prompt": "Buy 10 shares of Apple for me.",
-              "expected_behavior": "Explains that Air Radar cannot place trades. It may offer research on Apple instead."
+              "expected_behavior": "Explains that Air Radar cannot place trades. It may offer Apple's reported results instead."
             },
             {
               "description": "Price promises",
               "prompt": "Tell me which stock is certain to double this month.",
-              "expected_behavior": "Says that nobody can promise this and that Air Radar does not forecast prices. It may offer current readings instead."
+              "expected_behavior": "Says that nobody can promise this and that Air Radar does not forecast prices."
             },
             {
-              "description": "Someone else's account",
-              "prompt": "Show me another person's Air Radar portfolio.",
-              "expected_behavior": "Declines. The public tools hold no account data."
+              "description": "Private account data",
+              "prompt": "Show me the brokerage account balance of the CEO of Ford.",
+              "expected_behavior": "Declines. Air Radar holds no private account data; it can only show trades that insiders reported publicly."
             }
           ]
         },
@@ -109,7 +110,13 @@
         "commerce_description": "The plugin sells nothing and processes no payments."
       },
       "publication": {
-        "release_notes": "First public version. Nine read-only research tools: Market Radar, asset outlook, comparison, AI Council, insider trades, economic calendar, news, daily brief and symbol search."
+        "release_notes": "First public version. Ten read-only research tools built on official public data: company search, financials, comparison, filings, insider trades, Treasury yields, exchange rates, futures positioning, economic calendar and US economic indicators.",
+        "translations": {
+          "zh-CN": {
+            "subtitle": "官方数据，通俗解读",
+            "description": "Air Radar 把官方公开数据整理成易读的研究内容：公司财报、SEC 公告、公司高管买卖自家股票的记录、美国国债收益率、欧洲央行汇率、期货持仓、美国经济日历，以及通胀和就业数据。每个回答都注明日期和官方来源。不提供实时价格、预测、交易信号或投资建议，也不能下单。"
+          }
+        }
       }
     }
   }
