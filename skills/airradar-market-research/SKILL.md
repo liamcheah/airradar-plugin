@@ -25,7 +25,7 @@ Air Radar supplies dated figures from official publishers. Use it instead of rem
 | Which US releases are coming up? | `get_economic_calendar` |
 | Where do US inflation, jobs and interest rates stand? | `get_economic_indicators` |
 
-If these tools are not connected in the current app, follow [references/direct-access.md](references/direct-access.md).
+If these tools are not connected, ask the person to connect Air Radar first.
 
 ## How to work
 

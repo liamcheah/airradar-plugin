@@ -1,7 +1,5 @@
 # Air Radar
 
-[简体中文](README.zh-CN.md)
-
 Company and economic research for your AI assistant, taken from official public data and explained in plain English. Every answer carries its date and names its source.
 
 - **Server:** `https://airradar.pro/api/developer/mcp/public` (Streamable HTTP)
@@ -37,39 +35,7 @@ Air Radar is independent. None of these institutions endorses it.
 
 ## Install
 
-**Claude Code**
-
-```
-claude mcp add --transport http airradar https://airradar.pro/api/developer/mcp/public
-```
-
-Or install the plugin with its skill: `/plugin marketplace add liamcheah/airradar-plugin`, then `/plugin install airradar-market-intelligence@airradar`.
-
-**Codex**
-
-```
-codex mcp add airradar --url https://airradar.pro/api/developer/mcp/public
-```
-
-**Gemini CLI**
-
-```
-gemini extensions install https://github.com/liamcheah/airradar-plugin
-```
-
-**Qwen Code**
-
-```
-qwen extensions install liamcheah/airradar-plugin:airradar-market-intelligence
-```
-
-**Only the skill, for any agent that supports skills**
-
-```
-npx skills add liamcheah/airradar-plugin
-```
-
-**Any other app:** add the server address above. More about the tools: https://airradar.pro/mcp/public-data
+Install Air Radar from the Claude directory. It connects by itself and needs no account or key. More about the tools: https://airradar.pro/mcp/public-data
 
 ## Limits
 
