@@ -5,8 +5,8 @@
 为你的 AI 助手提供公司和经济研究：数据来自官方公开来源，并用通俗的语言解读。每个回答都注明日期和来源。
 
 - **服务器地址：** `https://airradar.pro/api/developer/mcp/public`（Streamable HTTP）
-- **登录：** 不需要
-- **权限：** 只读。不能下单、转账或修改任何账户。
+- **登录：** 研究工具不需要登录。免费的 Air Radar 账户可以保存自选股和决策笔记，首次使用时应用会请你登录。
+- **权限：** 研究工具只读。经你允许后，账户工具可以修改你的自选股和已保存的决策。任何工具都不能下单或转账。
 
 ## 可以这样问
 
@@ -32,6 +32,19 @@
 | `get_futures_positioning` | 大型投机者在 24 个期货市场的持仓 | CFTC |
 | `get_economic_calendar` | 即将公布的美国经济数据和美联储决议 | BLS、BEA、美国人口普查局、美联储 |
 | `get_economic_indicators` | 美国通胀、就业、工资和利率 | BLS、美联储 |
+
+使用免费账户还可以：
+
+| 工具 | 作用 |
+| --- | --- |
+| `get_watchlist` | 查看自选股 |
+| `add_to_watchlist` | 添加公司 |
+| `remove_from_watchlist` | 移除公司 |
+| `check_watchlist_changes` | 自上次查看以来的新财报、重要事件和内部人士交易 |
+| `save_decision` | 记录你对一家公司的决定和理由 |
+| `review_decisions` | 对照公司之后公布的业绩，回顾你的决定 |
+| `delete_decision` | 删除一条已保存的决定 |
+| `get_account_status` | 你的方案和已用名额 |
 
 Air Radar 是独立服务，未获上述任何机构认可或背书。
 

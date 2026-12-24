@@ -1,7 +1,7 @@
 ---
 name: airradar-market-research
-description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases.
-version: 3.1.1
+description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases. Also use when someone wants to keep a stock watchlist, asks what changed on it, or wants to record or review why they made an investment decision.
+version: 3.2.0
 license: MIT
 ---
 
@@ -24,6 +24,16 @@ Air Radar supplies dated figures from official publishers. Use it instead of rem
 | How are large speculators positioned? | `get_futures_positioning` |
 | Which US releases are coming up? | `get_economic_calendar` |
 | Where do US inflation, jobs and interest rates stand? | `get_economic_indicators` |
+
+These need the person's free Air Radar account. The app asks them to sign in when one is used:
+
+| Request | Tool |
+| --- | --- |
+| Show, add to or shorten my watchlist | `get_watchlist`, `add_to_watchlist`, `remove_from_watchlist` |
+| What did I miss? Anything new on my stocks? | `check_watchlist_changes` |
+| Write down what I decided and why | `save_decision` |
+| Was my thinking right? What happened since? | `review_decisions`, `delete_decision` |
+| Which plan do I have? | `get_account_status` |
 
 If these tools are not connected in the current app, follow [references/direct-access.md](references/direct-access.md).
 
@@ -48,4 +58,5 @@ If these tools are not connected in the current app, follow [references/direct-a
 
 - There are no live prices, trends, forecasts or news here. If someone needs them, say that these tools do not cover it.
 - Do not turn figures into price targets or instructions to buy or sell.
-- Nothing here places orders or changes an account.
+- Nothing here places orders or moves money.
+- Change the watchlist or journal only when the person asks for it. Save a decision in their own words, and confirm before deleting one.

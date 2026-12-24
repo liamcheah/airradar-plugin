@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "airradar-market-intelligence",
   "displayName": "Air Radar",
-  "version": "3.1.1",
+  "version": "3.2.0",
   "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
   "author": "Air Radar",
   "icon": "https://raw.githubusercontent.com/liamcheah/airradar-plugin/ed05843/assets/icon.png",
