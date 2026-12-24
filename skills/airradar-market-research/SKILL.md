@@ -1,7 +1,7 @@
 ---
 name: airradar-market-research
-description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases.
-version: 3.0.1
+description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases.
+version: 3.1.0
 license: MIT
 ---
 
@@ -14,6 +14,7 @@ Air Radar supplies dated figures from official publishers. Use it instead of rem
 | Question | Tool |
 | --- | --- |
 | What is the ticker of this company? | `search_companies` |
+| How is this company doing? What does Air Radar say about it? | `get_company_report` |
 | Is the company growing, profitable, in debt? | `get_company_financials` |
 | How do 2 to 5 companies compare? | `compare_companies` |
 | What did the company report to the SEC, and what does it mean? | `get_company_filings` |
@@ -29,7 +30,7 @@ If these tools are not connected in the current app, follow [references/direct-a
 ## How to work
 
 1. If the user gives a name instead of a ticker, call `search_companies` first.
-2. Start with one tool. Add a second only if it changes the answer.
+2. For an open question about a company, start with `get_company_report`. Give its overall reading, the checks behind it, what changed and what to watch. Mention any check marked weak or caution. Add a second tool only if it changes the answer.
 3. Give the date of every figure: the period end for company results, the report date for positioning.
 4. A missing figure means the company or publisher did not report it separately. Say so. Do not estimate it.
 5. When comparing companies, point out different period ends and currencies.
@@ -41,6 +42,7 @@ If these tools are not connected in the current app, follow [references/direct-a
 - Every number in the answer comes from a tool result, not from memory.
 - The company in the result is the one the person meant.
 - Any `warning` in the result is passed on.
+- The company report describes reported results. It is not a view on the share price.
 
 ## Limits
 

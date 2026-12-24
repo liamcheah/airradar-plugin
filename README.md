@@ -10,6 +10,7 @@ Company and economic research for your AI assistant, taken from official public 
 
 ## Things to ask
 
+- What does Air Radar say about Apple today, and why?
 - Is Nvidia still growing? Show its latest results.
 - Compare Apple, Microsoft and Costco on growth, margins and debt.
 - What important events has Tesla reported to the SEC recently?
@@ -21,6 +22,7 @@ Company and economic research for your AI assistant, taken from official public 
 | Tool | What it returns | Official source |
 | --- | --- | --- |
 | `search_companies` | The ticker for a company name | SEC |
+| `get_company_report` | One reading of a company, strong, mixed or weak, with the evidence, what changed and what to watch | SEC |
 | `get_company_financials` | Revenue, profit, margins, growth, cash and debt | SEC |
 | `compare_companies` | 2 to 5 companies side by side | SEC |
 | `get_company_filings` | Recent filings and what each one means | SEC |
@@ -71,7 +73,7 @@ npx skills add liamcheah/airradar-plugin
 
 ## Limits
 
-Company data covers firms that report to the US SEC. Some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice.
+Company data covers firms that report to the US SEC. Some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice. The company report follows fixed rules and describes reported results, not the share price.
 
 ## Privacy
 

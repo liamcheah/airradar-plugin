@@ -10,6 +10,7 @@
 
 ## 可以这样问
 
+- Air Radar 今天怎么看苹果公司？为什么？
 - 英伟达还在增长吗？给我看最新业绩。
 - 比较苹果、微软和好市多的增长、利润率和负债。
 - 特斯拉最近向 SEC 报告了哪些重要事件？
@@ -21,6 +22,7 @@
 | 工具 | 返回内容 | 官方来源 |
 | --- | --- | --- |
 | `search_companies` | 按公司名称查找股票代码 | SEC |
+| `get_company_report` | 公司综合报告：业绩强、中或弱，附依据、近期变化和后续关注点 | SEC |
 | `get_company_financials` | 收入、利润、利润率、增长、现金和负债 | SEC |
 | `compare_companies` | 并排比较 2 至 5 家公司 | SEC |
 | `get_company_filings` | 近期公告及其含义 | SEC |

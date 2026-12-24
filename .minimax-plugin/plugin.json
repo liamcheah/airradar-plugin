@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "name": "airradar-market-intelligence",
   "displayName": "Air Radar",
-  "version": "3.0.1",
-  "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
+  "version": "3.1.0",
+  "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
   "author": "Air Radar",
   "icon": "assets/icon.png",
   "category": "Business",
   "exampleQueries": [
-    "Is Nvidia still growing? Show its latest results.",
+    "What does Air Radar say about Apple today, and why?",
     "Compare Apple, Microsoft and Costco on growth, margins and debt.",
     "Which big US economic releases are due in the next two weeks?"
   ],

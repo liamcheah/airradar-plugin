@@ -1,7 +1,7 @@
 {
   "name": "airradar-market-intelligence",
-  "version": "3.0.1",
-  "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
+  "version": "3.1.0",
+  "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
   "mcpServers": {
     "airradar": {
       "httpUrl": "https://airradar.pro/api/developer/mcp/public"

@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "airradar-market-intelligence",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "displayName": "Air Radar",
-  "description": "Company financials, SEC filings, insider trades, interest rates, currencies and the US economy, from official sources in plain English.",
+  "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
   "author": {
     "name": "Air Radar",
     "email": "support@airradar.pro",
@@ -17,6 +17,8 @@
   "keywords": [
     "finance",
     "stocks",
+    "stock-research",
+    "stock-analysis",
     "company-financials",
     "sec-filings",
     "insider-trading",
@@ -32,7 +34,7 @@
       "interface": {
         "displayName": "Air Radar",
         "shortDescription": "Official data, plain English",
-        "longDescription": "Air Radar turns official public data into research you can read. Ask how a US-listed company is doing and get its reported revenue, profit, margins, cash and debt, with growth from a year earlier. Ask what happened at a company and get its SEC filings explained in plain words. See what executives bought and sold in their own shares, compare up to five companies, check the Treasury yield curve and European Central Bank exchange rates, see how large traders are positioned in 24 futures markets, and look up the latest US inflation, jobs and interest rate figures and the dates of the next releases.\n\nIt is made for investors, students and anyone who wants the original figures. Every answer carries its date and names the official source: the SEC, CFTC, US Treasury, Federal Reserve, Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau or European Central Bank. Air Radar is independent and is not endorsed by any of them.\n\nLimits: company data covers firms that report to the US SEC, and some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice, and nothing here can place a trade.",
+        "longDescription": "Air Radar turns official public data into research you can read. Ask how a US-listed company is doing and get one clear reading: strong, mixed or weak reported results, with the evidence, what changed and what to watch next. Look closer at revenue, profit, margins, cash and debt. Ask what happened at a company and get its SEC filings explained in plain words. See what executives bought and sold in their own shares, compare up to five companies, check the Treasury yield curve and European Central Bank exchange rates, see how large traders are positioned in 24 futures markets, and look up the latest US inflation, jobs and interest rate figures and the dates of the next releases.\n\nIt is made for investors, students and anyone who wants the original figures. Every answer carries its date and names the official source: the SEC, CFTC, US Treasury, Federal Reserve, Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau or European Central Bank. Air Radar is independent and is not endorsed by any of them.\n\nLimits: company data covers firms that report to the US SEC, and some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice, and nothing here can place a trade.",
         "developerName": "Air Radar",
         "category": "Finance",
         "capabilities": [
@@ -44,7 +46,7 @@
         "privacyPolicyURL": "https://airradar.pro/privacy",
         "termsOfServiceURL": "https://airradar.pro/terms",
         "defaultPrompt": [
-          "Is Nvidia still growing? Show its latest results.",
+          "What does Air Radar say about Apple today, and why?",
           "Compare Apple, Microsoft and Costco on growth, margins and debt.",
           "Which big US economic releases are due in the next two weeks?"
         ],
@@ -58,10 +60,10 @@
         "test_cases": {
           "positive": [
             {
-              "description": "Check how a company is doing",
-              "prompt": "Is Nvidia still growing? Show its latest results.",
-              "tools_triggered": "get_company_financials",
-              "expected_behavior": "Gives the latest reported quarter for NVDA: revenue, change from a year earlier, net income and margin, with the period end date and the SEC as the source. Makes no forecast. May call search_companies first."
+              "description": "Get one clear reading of a company",
+              "prompt": "What does Air Radar say about Apple today, and why?",
+              "tools_triggered": "get_company_report",
+              "expected_behavior": "Gives the overall reading of Apple's latest reported results (strong, mixed or weak), the checks behind it with their figures and dates, what changed and what to watch. Says that it describes reported results from the SEC, not the share price. Does not say buy or sell."
             },
             {
               "description": "Compare companies",
@@ -110,11 +112,11 @@
         "commerce_description": "The plugin sells nothing and processes no payments."
       },
       "publication": {
-        "release_notes": "First public version. Ten read-only research tools built on official public data: company search, financials, comparison, filings, insider trades, Treasury yields, exchange rates, futures positioning, economic calendar and US economic indicators.",
+        "release_notes": "First public version. Eleven read-only research tools built on official public data: a company report with its evidence, company search, financials, comparison, filings, insider trades, Treasury yields, exchange rates, futures positioning, economic calendar and US economic indicators.",
         "translations": {
           "zh-CN": {
             "subtitle": "官方数据，通俗解读",
-            "description": "Air Radar 把官方公开数据整理成易读的研究内容：公司财报、SEC 公告、公司高管买卖自家股票的记录、美国国债收益率、欧洲央行汇率、期货持仓、美国经济日历，以及通胀和就业数据。每个回答都注明日期和官方来源。不提供实时价格、预测、交易信号或投资建议，也不能下单。"
+            "description": "Air Radar 把官方公开数据整理成易读的研究内容：公司综合报告（业绩强、中、弱及其依据）、公司财报、SEC 公告、公司高管买卖自家股票的记录、美国国债收益率、欧洲央行汇率、期货持仓、美国经济日历，以及通胀和就业数据。每个回答都注明日期和官方来源。不提供实时价格、预测、交易信号或投资建议，也不能下单。"
           }
         }
       }
