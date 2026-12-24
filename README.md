@@ -3,8 +3,8 @@
 Company and economic research for your AI assistant, taken from official public data and explained in plain English. Every answer carries its date and names its source.
 
 - **Server:** `https://airradar.pro/api/developer/mcp/public` (Streamable HTTP)
-- **Sign-in:** none
-- **Access:** read-only. It cannot place trades, move money or change an account.
+- **Sign-in:** none for research. A free Air Radar account adds a watchlist and a decision journal; your app asks you to sign in the first time you use one.
+- **Access:** the research tools only read. With your permission, the account tools can change your watchlist and your saved decisions. Nothing can place trades or move money.
 
 ## Things to ask
 
@@ -14,6 +14,13 @@ Company and economic research for your AI assistant, taken from official public 
 - What important events has Tesla reported to the SEC recently?
 - Have any executives bought shares in their own company this week?
 - Which big US economic releases are due in the next two weeks, and where does inflation stand now?
+
+With a free account:
+
+- Add Apple, Costco and Nvidia to my Air Radar watchlist.
+- What did I miss on my watchlist since I last checked?
+- Save my decision: I am watching Costco because its sales keep growing. I would change my mind if growth falls below 3%.
+- Review my saved decisions. What has each company reported since?
 
 ## Tools
 
@@ -31,11 +38,24 @@ Company and economic research for your AI assistant, taken from official public 
 | `get_economic_calendar` | Upcoming US releases and Federal Reserve decisions | BLS, BEA, Census Bureau, Federal Reserve |
 | `get_economic_indicators` | US inflation, jobs, wages and interest rates | BLS, Federal Reserve |
 
+With a free account:
+
+| Tool | What it does |
+| --- | --- |
+| `get_watchlist` | Lists the companies you follow |
+| `add_to_watchlist` | Adds companies |
+| `remove_from_watchlist` | Takes companies off the list |
+| `check_watchlist_changes` | New reports, important events and insider trades since your last check |
+| `save_decision` | Keeps what you decided about a company and why |
+| `review_decisions` | Shows each decision next to what the company has reported since |
+| `delete_decision` | Deletes a saved decision |
+| `get_account_status` | Your plan and how many places you have used |
+
 Air Radar is independent. None of these institutions endorses it.
 
-## Install
+## Getting started
 
-Install Air Radar from the Claude directory. It connects by itself and needs no account or key. More about the tools: https://airradar.pro/mcp/public-data
+Add Air Radar from the Claude directory and ask a question. The research tools need no account. The first time you use the watchlist or the decision journal, Claude asks you to sign in to Air Radar. More about the tools: https://airradar.pro/mcp/public-data
 
 ## Limits
 
@@ -43,7 +63,7 @@ Company data covers firms that report to the US SEC. Some foreign companies publ
 
 ## Privacy
 
-The plugin runs no code on your computer. Your assistant sends Air Radar only the tool inputs, such as a ticker. Full policy: https://airradar.pro/privacy
+The plugin runs no code on your computer. Your assistant sends Air Radar only the tool inputs, such as a ticker. If you sign in, Air Radar keeps the watchlist and decisions you save. You can disconnect an app or delete a decision at https://airradar.pro/connected-apps. Full policy: https://airradar.pro/privacy
 
 ## Support
 
