@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "airradar-market-intelligence",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "displayName": "Air Radar",
   "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
   "author": {
@@ -51,9 +51,7 @@
           "Which big US economic releases are due in the next two weeks?"
         ],
         "brandColor": "#0891B2",
-        "brandColorDark": "#22D3EE",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
+        "brandColorDark": "#22D3EE"
       },
       "review": {
         "demo_recording_url": "https://videos.airradar.pro/air-radar-official-data-demo.mp4",

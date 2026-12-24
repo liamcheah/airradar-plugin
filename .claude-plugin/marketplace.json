@@ -12,7 +12,7 @@
       "name": "airradar-market-intelligence",
       "source": "./",
       "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "category": "finance"
     }
   ]
