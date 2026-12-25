@@ -1,4 +1,6 @@
 # Air Radar
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-liamcheah-airradar-plugin-18c05fa2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-liamcheah-airradar-plugin-18c05fa2)
+
 
 [English](README.md)
 
