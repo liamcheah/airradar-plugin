@@ -2,9 +2,9 @@
 
 Company and economic research for your AI assistant, taken from official public data and explained in plain English. Every answer carries its date and names its source.
 
-- **Server:** `https://airradar.pro/api/developer/mcp/public` (Streamable HTTP)
-- **Sign-in:** none for research. A free Air Radar account adds a watchlist and a decision journal; your app asks you to sign in the first time you use one.
-- **Access:** the research tools only read. With your permission, the account tools can change your watchlist and your saved decisions. Nothing can place trades or move money.
+- **Server:** `https://airradar.pro/api/developer/mcp/member` (Streamable HTTP)
+- **Sign-in:** a free Air Radar account. Claude asks for it when you connect.
+- **Access:** the research tools only read. With your permission, the account tools can change your watchlist, alerts, saved decisions and saved research. Nothing can place trades or move money.
 
 ## Things to ask
 
@@ -19,8 +19,11 @@ With a free account:
 
 - Add Apple, Costco and Nvidia to my Air Radar watchlist.
 - What did I miss on my watchlist since I last checked?
+- Email me through Air Radar when Costco publishes results or its insiders buy shares.
+- Every weekday morning, run my Air Radar daily check. If nothing is new, say so in one sentence.
 - Save my decision: I am watching Costco because its sales keep growing. I would change my mind if growth falls below 3%.
 - Review my saved decisions. What has each company reported since?
+- Save this research in Air Radar, so I can read it again later.
 
 ## Tools
 
@@ -49,13 +52,22 @@ With a free account:
 | `save_decision` | Keeps what you decided about a company and why |
 | `review_decisions` | Shows each decision next to what the company has reported since |
 | `delete_decision` | Deletes a saved decision |
+| `get_daily_check` | One short check for a morning or a scheduled task: news from your companies, decisions to look at again, and big US releases in the next two days |
+| `set_company_alerts` | Turns on emails about new results, important events or insider trades |
+| `get_company_alerts` | Lists your email alerts |
+| `remove_company_alerts` | Stops them |
+| `save_research` | Keeps a piece of research in your account |
+| `get_saved_research` | Lists your saved research, or opens one note |
+| `delete_research` | Deletes a saved note |
 | `get_account_status` | Your plan and how many places you have used |
+
+Alerts come from Air Radar by email, also when your AI app is closed. Free accounts get one summary a week, paid plans hear the same day.
 
 Air Radar is independent. None of these institutions endorses it.
 
 ## Getting started
 
-Add Air Radar from the Claude directory and ask a question. The research tools need no account. The first time you use the watchlist or the decision journal, Claude asks you to sign in to Air Radar. More about the tools: https://airradar.pro/mcp/public-data
+Add Air Radar from the Claude directory, sign in with a free Air Radar account when Claude asks, and ask a question. More about the tools: https://airradar.pro/mcp/public-data
 
 ## Limits
 
@@ -63,7 +75,7 @@ Company data covers firms that report to the US SEC. Some foreign companies publ
 
 ## Privacy
 
-The plugin runs no code on your computer. Your assistant sends Air Radar only the tool inputs, such as a ticker. If you sign in, Air Radar keeps the watchlist and decisions you save. You can disconnect an app or delete a decision at https://airradar.pro/connected-apps. Full policy: https://airradar.pro/privacy
+The plugin runs no code on your computer. Your assistant sends Air Radar only the tool inputs, such as a ticker. If you sign in, Air Radar keeps the watchlist, alerts, decisions and research you save, and emails you about the alerts you set. You can disconnect an app, stop an alert or delete saved work at https://airradar.pro/connected-apps. Full policy: https://airradar.pro/privacy
 
 ## Support
 
