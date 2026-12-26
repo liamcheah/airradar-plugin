@@ -1,7 +1,7 @@
 ---
 name: airradar-market-research
-description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases. Also use when someone wants to keep a stock watchlist, asks what changed on it, or wants to record or review why they made an investment decision.
-version: 3.2.0
+description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases. Also use when someone wants to keep a stock watchlist, asks what changed on it, wants a daily check or email alerts about companies, wants to record or review why they made an investment decision, or wants to save research for later.
+version: 3.3.0
 license: MIT
 ---
 
@@ -31,8 +31,11 @@ These need the person's free Air Radar account. The app asks them to sign in whe
 | --- | --- |
 | Show, add to or shorten my watchlist | `get_watchlist`, `add_to_watchlist`, `remove_from_watchlist` |
 | What did I miss? Anything new on my stocks? | `check_watchlist_changes` |
+| My morning check, or a scheduled task | `get_daily_check` |
+| Email me when something happens at these companies | `set_company_alerts`, `get_company_alerts`, `remove_company_alerts` |
 | Write down what I decided and why | `save_decision` |
 | Was my thinking right? What happened since? | `review_decisions`, `delete_decision` |
+| Keep this research, or find it again | `save_research`, `get_saved_research`, `delete_research` |
 | Which plan do I have? | `get_account_status` |
 
 If these tools are not connected in the current app, follow [references/direct-access.md](references/direct-access.md).
@@ -47,6 +50,12 @@ If these tools are not connected in the current app, follow [references/direct-a
 6. Name the official source, and link the filing when you rely on it.
 7. Answer in the language the person used.
 
+## The daily check
+
+- Call `get_daily_check` once. When `anythingNew` is false, answer in one sentence and stop.
+- Otherwise keep it under 150 words: what is new at each company and why it matters, any decision due for review, then the economic releases of the next two days. Link the filing for each fact.
+- For a list or a screenshot of holdings, show the tickers you read from it and wait for a yes before adding them to the watchlist. Never ask for account numbers or passwords.
+
 ## Check before answering
 
 - Every number in the answer comes from a tool result, not from memory.
@@ -59,4 +68,5 @@ If these tools are not connected in the current app, follow [references/direct-a
 - There are no live prices, trends, forecasts or news here. If someone needs them, say that these tools do not cover it.
 - Do not turn figures into price targets or instructions to buy or sell.
 - Nothing here places orders or moves money.
-- Change the watchlist or journal only when the person asks for it. Save a decision in their own words, and confirm before deleting one.
+- Change the watchlist, alerts, journal or saved research only when the person asks for it. Save a decision in their own words, and confirm before deleting anything.
+- After setting an alert, say when the emails come. The result states it.

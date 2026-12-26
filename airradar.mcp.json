@@ -4,7 +4,7 @@
     "airradar": {
       "type": "streamable-http",
       "url": "https://airradar.pro/api/developer/mcp/public",
-      "description": "Research from official public data, with a watchlist and decision journal, by Air Radar",
+      "description": "Research from official public data, with a watchlist, email alerts and saved research, by Air Radar",
       "timeout": 30000
     }
   }
