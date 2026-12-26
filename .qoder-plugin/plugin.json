@@ -6,6 +6,6 @@
     "name": "Air Radar"
   },
   "skills": [
-    "skills/airradar-market-research"
+    "./skills/airradar-market-research"
   ]
 }
