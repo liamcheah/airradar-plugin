@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "airradar-market-intelligence",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "displayName": "Air Radar",
-  "description": "Company reports with the evidence, SEC filings, insider trades, interest rates and the US economy, from official sources in plain English.",
+  "description": "Stock market research for investors and traders: company reports, SEC filings, insider trades, market search and email alerts, from official sources.",
   "author": {
     "name": "Air Radar",
     "email": "support@airradar.pro",
@@ -33,13 +33,16 @@
     "com.openai": {
       "interface": {
         "displayName": "Air Radar",
-        "shortDescription": "Official data, plain English",
-        "longDescription": "Air Radar turns official public data into research you can read. Ask how a US-listed company is doing and get one clear reading: strong, mixed or weak reported results, with the evidence, what changed and what to watch next. Look closer at revenue, profit, margins, cash and debt. Ask what happened at a company and get its SEC filings explained in plain words. See what executives bought and sold in their own shares, compare up to five companies, check the Treasury yield curve and European Central Bank exchange rates, see how large traders are positioned in 24 futures markets, and look up the latest US inflation, jobs and interest rate figures and the dates of the next releases.\n\nWith a free Air Radar account you can also keep a watchlist, get one short check each morning, receive an email when a company you follow publishes results or its insiders trade, write down why you made a decision so you can review it later, and save research to read again.\n\nIt is made for investors, students and anyone who wants the original figures. Every answer carries its date and names the official source: the SEC, CFTC, US Treasury, Federal Reserve, Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau or European Central Bank. Air Radar is independent and is not endorsed by any of them.\n\nLimits: company data covers firms that report to the US SEC, and some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice, and nothing here can place a trade.",
+        "shortDescription": "Stock research and alerts",
+        "longDescription": "Air Radar turns official public data into research you can read. Ask how a US-listed company is doing and get one clear reading: strong, mixed or weak reported results, with the evidence, what changed and what to watch next. Look closer at revenue, profit, margins, cash and debt. Ask what happened at a company and get its SEC filings explained in plain words. See what executives bought and sold in their own shares, compare up to five companies, check the Treasury yield curve and European Central Bank exchange rates, see how large traders are positioned in 24 futures markets, and look up the latest US inflation, jobs and interest rate figures and the dates of the next releases.\n\nWith a free Air Radar account you can also search about 3,700 US companies by growth, profit, size, debt and insider buying; see restated accounts, auditor changes and deals across the whole market; read what large investors such as Berkshire Hathaway bought and sold; find the new risks in an annual report; and check everything you own at once. Keep a watchlist, get one short check each morning, receive an email when a company you follow publishes results or when something new fits your search, write down why you made a decision so you can review it later, and save research to read again.\n\nIt is made for investors, active traders, analysts, students and anyone who wants the original figures. Every answer carries its date and names the official source: the SEC, CFTC, US Treasury, Federal Reserve, Bureau of Labor Statistics, Bureau of Economic Analysis, Census Bureau or European Central Bank. Air Radar is independent and is not endorsed by any of them.\n\nLimits: company data covers firms that report to the US SEC, and some foreign companies publish only yearly figures. There are no live prices, forecasts, trade signals or financial advice, and nothing here can place a trade.",
         "developerName": "Air Radar",
         "category": "Finance",
         "capabilities": [
           "Company research",
-          "Economic data"
+          "Market search",
+          "Insider trades",
+          "Economic data",
+          "Watchlist and email alerts"
         ],
         "websiteURL": "https://airradar.pro",
         "supportURL": "https://airradar.pro/contact",
@@ -110,7 +113,7 @@
         "commerce_description": "The plugin sells nothing and processes no payments."
       },
       "publication": {
-        "release_notes": "First public version. Eleven read-only research tools built on official public data: a company report with its evidence, company search, financials, comparison, filings, insider trades, Treasury yields, exchange rates, futures positioning, economic calendar and US economic indicators. With a free account, fifteen more tools keep a watchlist, run one daily check, set email alerts, hold a journal of decisions and save research.",
+        "release_notes": "First public version, package 3.4.0. Eleven research tools that need no sign-in, built on official public data: company report, search, financials, comparison, filings, insider trades, Treasury yields, exchange rates, futures positioning, economic calendar and US economic indicators. With a free account, 23 more: watchlist, daily check, email alerts, decision journal, saved research, market search, market events, holdings of large investors, new risks in annual reports, portfolio check-up and market watches.",
         "translations": {
           "zh-CN": {
             "subtitle": "官方数据，通俗解读",
