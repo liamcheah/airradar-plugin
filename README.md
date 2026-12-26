@@ -4,7 +4,7 @@ Company and economic research for your AI assistant, taken from official public 
 
 - **Server:** `https://airradar.pro/api/developer/mcp/member` (Streamable HTTP)
 - **Sign-in:** a free Air Radar account. Claude asks for it when you connect.
-- **Access:** the research tools only read. With your permission, the account tools can change your watchlist, alerts, saved decisions and saved research. Nothing can place trades or move money.
+- **Access:** the research tools only read. With your permission, the account tools can change your watchlist, alerts, market watches, saved decisions and saved research. Nothing can place trades or move money.
 
 ## Things to ask
 
@@ -21,6 +21,12 @@ With a free account:
 - What did I miss on my watchlist since I last checked?
 - Email me through Air Radar when Costco publishes results or its insiders buy shares.
 - Every weekday morning, run my Air Radar daily check. If nothing is new, say so in one sentence.
+- Check everything on my watchlist at once. Which companies need a closer look, and why?
+- Search the US market: sales growing over 20%, profitable, more cash than debt.
+- Which US companies reported restated accounts or an auditor change this week?
+- What did Berkshire Hathaway buy and sell last quarter?
+- Which new risks did Apple add to its annual report this year?
+- Watch the market and email me when several insiders buy the same company.
 - Save my decision: I am watching Costco because its sales keep growing. I would change my mind if growth falls below 3%.
 - Review my saved decisions. What has each company reported since?
 - Save this research in Air Radar, so I can read it again later.
@@ -59,9 +65,17 @@ With a free account:
 | `save_research` | Keeps a piece of research in your account |
 | `get_saved_research` | Lists your saved research, or opens one note |
 | `delete_research` | Deletes a saved note |
-| `get_account_status` | Your plan and how many places you have used |
+| `review_portfolio` | Checks up to 40 companies at once and says which need a closer look |
+| `search_market` | Searches about 3,700 US companies by growth, profit, size, cash against debt and insider buying |
+| `get_market_events` | Restated accounts, auditor changes, bankruptcies, new bosses, deals and results across the market |
+| `get_investor_holdings` | What 38 large investors reported, and what they bought and sold |
+| `get_risk_changes` | The risks a company added to its annual report, and the ones it removed |
+| `set_market_watch` | Keeps a search running and emails you when something new fits |
+| `get_market_watches` | Lists your market watches |
+| `remove_market_watch` | Stops one |
+| `get_account_status` | Your plan, how many places you have used, and how much is shown at once |
 
-Alerts come from Air Radar by email, also when your AI app is closed. Free accounts get one summary a week, paid plans hear the same day.
+Alerts and market watches come from Air Radar by email, also when your AI app is closed. Free accounts get one summary a week, paid plans are checked every two hours or every 30 minutes. [Limits of each plan](https://airradar.pro/mcp#plans).
 
 Air Radar is independent. None of these institutions endorses it.
 

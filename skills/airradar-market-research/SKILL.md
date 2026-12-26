@@ -1,7 +1,7 @@
 ---
 name: airradar-market-research
-description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases. Also use when someone wants to keep a stock watchlist, asks what changed on it, wants a daily check or email alerts about companies, wants to record or review why they made an investment decision, or wants to save research for later.
-version: 3.3.0
+description: Researches companies and the US economy with Air Radar, using official public data. Use when someone asks for an analysis of a stock or company, how a US-listed company is doing (revenue, profit, margins, debt), wants companies compared, asks what a company filed with the SEC, what insiders bought or sold, or asks about Treasury yields, exchange rates, futures positioning, inflation, jobs, interest rates or upcoming US economic releases. Also use when someone wants to keep a stock watchlist, asks what changed on it, wants a daily check or email alerts about companies, wants to record or review why they made an investment decision, or wants to save research for later. Also use to search the US market for companies that fit a set of conditions, to find warning signs or insider buying across all companies, to see what a large investor such as Berkshire Hathaway holds, to find new risks in an annual report, or to check a whole portfolio at once.
+version: 3.4.1
 license: MIT
 ---
 
@@ -36,7 +36,13 @@ These use what the person keeps in their Air Radar account:
 | Write down what I decided and why | `save_decision` |
 | Was my thinking right? What happened since? | `review_decisions`, `delete_decision` |
 | Keep this research, or find it again | `save_research`, `get_saved_research`, `delete_research` |
-| Which plan do I have? | `get_account_status` |
+| Check everything I own | `review_portfolio` |
+| Find companies that fit these conditions | `search_market` |
+| Which companies reported warning signs, deals or a new boss? | `get_market_events` |
+| What does this large investor hold, buy and sell? | `get_investor_holdings` |
+| Which risks are new in the annual report? | `get_risk_changes` |
+| Keep looking and email me when something new fits | `set_market_watch`, `get_market_watches`, `remove_market_watch` |
+| Which plan do I have, and what does it hold? | `get_account_status` |
 
 If these tools are not connected, ask the person to connect Air Radar first.
 
@@ -56,6 +62,14 @@ If these tools are not connected, ask the person to connect Air Radar first.
 - Otherwise keep it under 150 words: what is new at each company and why it matters, any decision due for review, then the economic releases of the next two days. Link the filing for each fact.
 - For a list or a screenshot of holdings, show the tickers you read from it and wait for a yes before adding them to the watchlist. Never ask for account numbers or passwords.
 
+## Whole-market questions
+
+- `search_market` answers "which companies": growth, profit, size, cash against debt, insiders buying. Say which conditions were used, and that takeovers and one-off items can distort growth.
+- For a long list, show the ten most relevant in a table and offer the rest. Follow up with `get_company_report` for one or two names, not for all.
+- Holdings of large investors are up to four and a half months old when the next report comes. Give the date of the report.
+- A search result or an event is a reason to read the filing. It is not a verdict on the company.
+- When a result says a plan limit was reached, state the limit once as a fact and go on with what was returned.
+
 ## Check before answering
 
 - Every number in the answer comes from a tool result, not from memory.
@@ -68,5 +82,5 @@ If these tools are not connected, ask the person to connect Air Radar first.
 - There are no live prices, trends, forecasts or news here. If someone needs them, say that these tools do not cover it.
 - Do not turn figures into price targets or instructions to buy or sell.
 - Nothing here places orders or moves money.
-- Change the watchlist, alerts, journal or saved research only when the person asks for it. Save a decision in their own words, and confirm before deleting anything.
-- After setting an alert, say when the emails come. The result states it.
+- Change the watchlist, alerts, market watches, journal or saved research only when the person asks for it. Save a decision in their own words, and confirm before deleting anything.
+- After setting an alert or a market watch, say when the emails come. The result states it.
